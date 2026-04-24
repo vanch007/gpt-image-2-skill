@@ -66,7 +66,7 @@ def main() -> None:
     parser.add_argument("--mask", "-m", default=None, help="optional mask image")
     parser.add_argument("--size", "-s", default="1k", help="auto, 1k, 2k, 4k, or valid WxH")
     parser.add_argument("--ratio", "-r", default=None, help="aspect ratio for shorthand sizes")
-    parser.add_argument("--quality", "-q", default="medium", choices=["low", "medium", "high"])
+    parser.add_argument("--quality", "-q", default="high", choices=["low", "medium", "high"])
     parser.add_argument("--bg", "--background", default="auto", choices=["opaque", "auto"])
     parser.add_argument("--moderation", default="auto", choices=["auto", "low"])
     parser.add_argument("--format", "-f", default="png", choices=["png", "webp", "jpeg"])

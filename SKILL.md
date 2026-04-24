@@ -19,7 +19,6 @@ python3 scripts/generate_image.py \
   "simple red lantern" \
   --size 4k \
   --ratio 16:9 \
-  --quality medium \
   --bg opaque \
   --format png \
   --output /tmp/gpt_image_2_image.png
@@ -52,6 +51,8 @@ Codex OAuth client and write the refreshed values back to the same auth file.
 
 ## Notes
 
+- Image generation and editing default to `--quality high` when quality is not
+  specified.
 - `--size 4k --ratio 16:9` maps to `3840x2160`; the longest edge never exceeds
   the current `gpt-image-2` limit of `3840`.
 - Safety rejections are not bypassed. `response.failed` and `response.incomplete`

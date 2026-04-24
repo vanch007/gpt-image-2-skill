@@ -65,7 +65,7 @@ def main() -> None:
     parser.add_argument("prompt", help="Image prompt")
     parser.add_argument("--size", "-s", default="1k", help="auto, 1k, 2k, 4k, or valid WxH")
     parser.add_argument("--ratio", "-r", default=None, help="1:1, 4:3, 3:4, 16:9, 9:16, 3:2, 2:3, 4:5, 5:4, 21:9")
-    parser.add_argument("--quality", "-q", default="medium", choices=["low", "medium", "high"])
+    parser.add_argument("--quality", "-q", default="high", choices=["low", "medium", "high"])
     parser.add_argument("--bg", "--background", default="auto", choices=["opaque", "auto"])
     parser.add_argument("--moderation", default="auto", choices=["auto", "low"])
     parser.add_argument("--format", "-f", default="png", choices=["png", "webp", "jpeg"])

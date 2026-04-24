@@ -16,6 +16,7 @@ It does not require CLIProxyAPI and does not call a localhost reverse proxy.
 - Direct Codex chat CLI.
 - Direct `gpt-image-2` image generation.
 - Direct `gpt-image-2` image editing with local image inputs.
+- Default image quality is `high` when `--quality` is not specified.
 - Automatic auth discovery from local Codex auth files.
 - Automatic token refresh when the access token is expired or close to expiry.
 - Clear upstream error reporting for `response.failed` and `response.incomplete`.
@@ -56,13 +57,13 @@ python3 scripts/generate_image.py \
   "simple red lantern on a plain dark table" \
   --size 4k \
   --ratio 16:9 \
-  --quality medium \
   --bg opaque \
   --format png \
   --output /tmp/gpt_image_2_image.png
 ```
 
 `--size 4k --ratio 16:9` maps to `3840x2160`.
+If `--quality` is omitted, the CLI uses `high`.
 
 ## Edit Image
 
@@ -73,6 +74,8 @@ python3 scripts/edit_image.py \
   --size 1k \
   --output /tmp/gpt_image_2_edit.png
 ```
+
+Image editing also defaults to `--quality high` when no quality is specified.
 
 ## Environment Variables
 
