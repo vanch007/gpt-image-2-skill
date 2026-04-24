@@ -112,7 +112,7 @@ def main() -> None:
         print(f"Saved: {out_path} ({len(images[0]) / 1024:.0f} KB)")
         return
 
-    out_dir = Path(args.output_dir or "/tmp/codex-api-edits").expanduser()
+    out_dir = Path(args.output_dir or "/tmp/gpt-image-2-skill-edits").expanduser()
     out_dir.mkdir(parents=True, exist_ok=True)
     ts = int(time.time())
     for i, img in enumerate(images):

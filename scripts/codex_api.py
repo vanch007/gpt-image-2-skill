@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Shared standalone Codex API helpers."""
+"""Shared standalone gpt-image-2 skill helpers."""
 
 from __future__ import annotations
 

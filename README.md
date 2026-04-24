@@ -1,7 +1,7 @@
-# codex-api skill
+# gpt-image-2-skill
 
-Standalone Codex API command-line skill for chat, `gpt-image-2` image generation,
-and image editing.
+Standalone `gpt-image-2` command-line skill for image generation and image
+editing. It also includes a small Codex chat smoke-test helper for checking auth.
 
 This skill directly calls:
 
@@ -59,7 +59,7 @@ python3 scripts/generate_image.py \
   --quality medium \
   --bg opaque \
   --format png \
-  --output /tmp/codex_api_image.png
+  --output /tmp/gpt_image_2_image.png
 ```
 
 `--size 4k --ratio 16:9` maps to `3840x2160`.
@@ -71,7 +71,7 @@ python3 scripts/edit_image.py \
   "make the background white" \
   --image /tmp/input.png \
   --size 1k \
-  --output /tmp/codex_api_edit.png
+  --output /tmp/gpt_image_2_edit.png
 ```
 
 ## Environment Variables

@@ -1,36 +1,36 @@
 ---
-name: codex-api
-description: Standalone Codex API CLI for chat, GPT-5 models, gpt-image-2 image generation, and image editing. Directly calls chatgpt.com/backend-api/codex/responses using local Codex auth files, without CLIProxyAPI or a localhost reverse proxy.
+name: gpt-image-2-skill
+description: Standalone gpt-image-2 image generation and image editing skill. Directly calls chatgpt.com/backend-api/codex/responses using local Codex auth files, without CLIProxyAPI or a localhost reverse proxy.
 ---
 
-# codex-api
+# gpt-image-2-skill
 
-Standalone Codex API command-line skill. It does not require CLIProxyAPI, does not call
+Standalone `gpt-image-2` command-line skill. It does not require CLIProxyAPI, does not call
 `127.0.0.1:8317`, and directly uses local Codex login credentials.
 
 ## Commands
 
 ```bash
-python3 /Users/vanch/.gemini/antigravity/skills/codex-api/scripts/chat.py "ping"
+python3 /Users/vanch/.gemini/antigravity/skills/gpt-image-2-skill/scripts/chat.py "ping"
 ```
 
 ```bash
-python3 /Users/vanch/.gemini/antigravity/skills/codex-api/scripts/generate_image.py \
+python3 /Users/vanch/.gemini/antigravity/skills/gpt-image-2-skill/scripts/generate_image.py \
   "simple red lantern" \
   --size 4k \
   --ratio 16:9 \
   --quality medium \
   --bg opaque \
   --format png \
-  --output /Users/vanch/Downloads/codex_api_image.png
+  --output /Users/vanch/Downloads/gpt_image_2_image.png
 ```
 
 ```bash
-python3 /Users/vanch/.gemini/antigravity/skills/codex-api/scripts/edit_image.py \
+python3 /Users/vanch/.gemini/antigravity/skills/gpt-image-2-skill/scripts/edit_image.py \
   "make the background white" \
   --image /Users/vanch/Downloads/input.png \
   --size 1k \
-  --output /Users/vanch/Downloads/codex_api_edit.png
+  --output /Users/vanch/Downloads/gpt_image_2_edit.png
 ```
 
 ## Auth
