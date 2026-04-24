@@ -11,26 +11,26 @@ Standalone `gpt-image-2` command-line skill. It does not require CLIProxyAPI, do
 ## Commands
 
 ```bash
-python3 /Users/vanch/.gemini/antigravity/skills/gpt-image-2-skill/scripts/chat.py "ping"
+python3 scripts/chat.py "ping"
 ```
 
 ```bash
-python3 /Users/vanch/.gemini/antigravity/skills/gpt-image-2-skill/scripts/generate_image.py \
+python3 scripts/generate_image.py \
   "simple red lantern" \
   --size 4k \
   --ratio 16:9 \
   --quality medium \
   --bg opaque \
   --format png \
-  --output /Users/vanch/Downloads/gpt_image_2_image.png
+  --output /tmp/gpt_image_2_image.png
 ```
 
 ```bash
-python3 /Users/vanch/.gemini/antigravity/skills/gpt-image-2-skill/scripts/edit_image.py \
+python3 scripts/edit_image.py \
   "make the background white" \
-  --image /Users/vanch/Downloads/input.png \
+  --image /tmp/input.png \
   --size 1k \
-  --output /Users/vanch/Downloads/gpt_image_2_edit.png
+  --output /tmp/gpt_image_2_edit.png
 ```
 
 ## Auth
